@@ -1,0 +1,6 @@
+Flask==3.0.3
+gunicorn>=22.0.0
+yt-dlp>=2024.8.6
+openai-whisper>=20231117
+deep-translator>=1.11.4
+Pillow>=10.4.0
